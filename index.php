@@ -16,6 +16,8 @@ $title = "Git Workflow Simulation";
     <h1><?php echo $title; ?></h1>
 
     <p>Selamat datang di praktikum Git Workflow.</p>
+    
+    <p>Halaman ini digunakan untuk mensimulasikan penggunaan Git dan GitHub dalam pengembangan perangkat lunak secara kolaboratif.</p>
 
     <button onclick="showMessage()">Klik Saya</button>
 
