@@ -5,3 +5,5 @@ function showMessage() {
 }
 
 console.log("Git Workflow Simulation loaded.");
+
+consoke.log("ini tambahan untuk commit");
