@@ -5,3 +5,7 @@ function showMessage() {
 }
 
 console.log("Git Workflow Simulation loaded.");
+
+document.addEventListener("DOMContentLoaded", function() {
+    alert("Selamat datang di halaman latihan Git Workflow PMPL.");
+});
