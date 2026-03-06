@@ -16,3 +16,36 @@ button {
     font-size: 16px;
     cursor: pointer;
 }
+
+button:hover {
+    background-color: #4a90e2;
+}
+.dark-mode {
+    background-color: #222;
+    color: white;
+}
+
+.dark-mode h1 {
+    color: white;
+}
+
+.container {
+    background-color: white;
+    width: 400px;
+    margin:auto;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.time {
+    color: #500;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+footer {
+    margin-top: 40px;
+    color: #777;
+    font-size: 14px;
+}
+
