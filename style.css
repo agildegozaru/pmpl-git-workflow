@@ -1,18 +1,19 @@
 /* Git Workflow Simulation Styles */
 
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f4f4f4;
+    font-family: "Times New Roman", serif;
+    background-color: #c3cccd;
+    /* Ubah warna background */
     text-align: center;
     margin-top: 50px;
 }
 
 h1 {
-    color: #333;
+    color: blue;
 }
 
 button {
-    padding: 10px 20px;
+    padding: 10px 25px;
     font-size: 16px;
     cursor: pointer;
 }
