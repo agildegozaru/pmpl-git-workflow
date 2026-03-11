@@ -2,7 +2,7 @@
 // Git Workflow Simulation
 // File ini digunakan untuk simulasi perubahan dalam praktikum Git.
 
-$title = "Git Workflow Simulation";
+$title = "Praktikum Git Workflow PMPL";
 ?>
 
 <!DOCTYPE html>
