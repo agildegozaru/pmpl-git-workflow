@@ -17,7 +17,15 @@ $title = "Git Workflow Simulation";
 
     <p>Selamat datang di praktikum Git Workflow.</p>
 
+    <p>Halaman ini dibuat untuk membahas perekonomian</p>
+
+    <p>Perekonomian adalah sistem, aturan, dan aktivitas menyeluruh yang mencakup produksi, distribusi, perdagangan, dan konsumsi barang serta jasa di suatu wilayah atau negara</p>
+
     <button onclick="showMessage()">Klik Saya</button>
+
+    <footer>
+        <p>PMPL - Kelompok 5</p>
+    </footer>
 
     <script src="script.js"></script>
 </body>
